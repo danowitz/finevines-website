@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T08:22:12Z",
+  "updated": "2026-11-29T08:22:33Z",
   "windowDays": 30,
   "wines": [
     {
@@ -12,19 +12,19 @@
     },
     {
       "slug": "eden-rift-vineyards-valliant-pinot-noir-2023",
-      "cases": 60.41667
+      "cases": 56.16667
     },
     {
       "slug": "domaine-de-la-villaudiere-sauvignon-blanc-igp-val-de-loire-2025",
-      "cases": 57.16666
+      "cases": 54.16666
     },
     {
       "slug": "jl-chave-selection-cotes-du-rhone-mon-coeur-2024",
-      "cases": 51.66673
+      "cases": 48.66673
     },
     {
-      "slug": "domaine-romain-reverdy-sancerre-florilege-2025",
-      "cases": 50.08334
+      "slug": "henri-bourgeois-pure-sauvignon-blanc-vin-de-pays-2025",
+      "cases": 44.16666
     }
   ]
 }

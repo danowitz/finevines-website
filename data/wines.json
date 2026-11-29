@@ -25557,8 +25557,8 @@
     "abv": "5.9%",
     "bottleSize": "500 ml",
     "drinkWindow": "Drink now",
-    "imagePath": "assets/img/wines/cider-farm-equinox-cider.svg",
-    "imageSource": "generated-label",
+    "imagePath": "assets/img/wines/cider-farm-equinox-cider.jpg",
+    "imageSource": "scraped-web",
     "sources": {
       "abv": "found",
       "appellation": "found",
@@ -25570,14 +25570,18 @@
       "drinkWindow": "derived",
       "finish": "derived",
       "foodPairings": "derived",
-      "image": "derived",
+      "image": "found",
       "palate": "derived",
       "sommelierNotes": "derived"
     },
-    "metadataScore": 31,
+    "metadataScore": 38,
     "matchConfidence": 85,
     "enrichedAt": "2026-10-29T08:26:56Z",
-    "slug": "cider-farm-equinox-cider"
+    "slug": "cider-farm-equinox-cider",
+    "imageReviewStatus": "",
+    "imageReviewedAt": "",
+    "imageReviewActionId": "",
+    "imageSourceUrl": "https://www.theciderfarm.com/product/equinox/"
   },
   {
     "id": "01tPL000009JqowYAC",
@@ -25610,7 +25614,7 @@
     "drinkWindow": "drink now to 2027",
     "imagePath": "assets/img/wines/cider-farm-oak-aged-cider.jpg",
     "imageSource": "scraped-web",
-    "imageSourceUrl": "https://www.theciderfarm.com/product/oak-aged-cider/",
+    "imageSourceUrl": "https://finevines.com/producers/cider-farm",
     "sources": {
       "abv": "found",
       "appellation": "found",
@@ -25629,7 +25633,10 @@
     "metadataScore": 38,
     "matchConfidence": 85,
     "enrichedAt": "2026-07-29T07:07:04Z",
-    "slug": "cider-farm-oak-aged-cider"
+    "slug": "cider-farm-oak-aged-cider",
+    "imageReviewStatus": "",
+    "imageReviewedAt": "",
+    "imageReviewActionId": ""
   },
   {
     "id": "01tPL00000IzimYYAR",
@@ -25661,8 +25668,8 @@
     "abv": "5.4%–5.9%",
     "bottleSize": "500 ml or accommodates 19.5 l format",
     "drinkWindow": "drink now to enjoy freshness of oak character",
-    "imagePath": "assets/img/wines/cider-farm-oak-aged-cider.svg",
-    "imageSource": "generated-label",
+    "imagePath": "assets/img/wines/cider-farm-oak-aged-cider.jpg",
+    "imageSource": "scraped-web",
     "sources": {
       "abv": "found",
       "appellation": "derived",
@@ -25674,14 +25681,18 @@
       "drinkWindow": "derived",
       "finish": "derived",
       "foodPairings": "found",
-      "image": "derived",
+      "image": "found",
       "palate": "derived",
       "sommelierNotes": "derived"
     },
-    "metadataScore": 31,
+    "metadataScore": 38,
     "matchConfidence": 80,
     "enrichedAt": "2026-10-29T08:26:56Z",
-    "slug": "cider-farm-oak-aged-cider"
+    "slug": "cider-farm-oak-aged-cider",
+    "imageReviewStatus": "",
+    "imageReviewedAt": "",
+    "imageReviewActionId": "",
+    "imageSourceUrl": "https://finevines.com/producers/cider-farm"
   },
   {
     "id": "01tPL000009Ju1JYAS",
@@ -25714,7 +25725,7 @@
     "bottleSize": "500ml",
     "imagePath": "assets/img/wines/cider-farm-oak-aged-cider.jpg",
     "imageSource": "scraped-web",
-    "imageSourceUrl": "https://www.theciderfarm.com/product/oak-aged-cider/",
+    "imageSourceUrl": "https://finevines.com/producers/cider-farm",
     "sources": {
       "abv": "found",
       "appellation": "missing",
@@ -25733,7 +25744,10 @@
     "metadataScore": 38,
     "matchConfidence": 85,
     "enrichedAt": "2026-07-29T07:07:08Z",
-    "slug": "cider-farm-oak-aged-cider"
+    "slug": "cider-farm-oak-aged-cider",
+    "imageReviewStatus": "",
+    "imageReviewedAt": "",
+    "imageReviewActionId": ""
   },
   {
     "id": "01tPL00000CjIczYAF",
@@ -131198,6 +131212,7 @@
     "drinkWindow": "Drink 2030–2055",
     "imagePath": "assets/img/wines/vine-hill-ranch-cabernet-sauvignon-napa-valley-vine-hill-ranch-vineyard-2023.jpg",
     "imageSource": "scraped-web",
+    "imageSourceUrl": "https://www.fallingbrightwinemerchants.com/Vine-Hill-Ranch-Cabernet-Sauvignon-2023-p/vhr2023cab.htm",
     "sources": {
       "abv": "missing",
       "appellation": "found",
@@ -131216,11 +131231,7 @@
     "metadataScore": 85,
     "matchConfidence": 95,
     "enrichedAt": "2026-10-28T08:27:08Z",
-    "slug": "vine-hill-ranch-cabernet-sauvignon-napa-valley-vine-hill-ranch-vineyard-2023",
-    "imageReviewStatus": "",
-    "imageReviewedAt": "",
-    "imageReviewActionId": "",
-    "imageSourceUrl": "https://www.fallingbrightwinemerchants.com/Vine-Hill-Ranch-Cabernet-Sauvignon-2023-p/vhr2023cab.htm"
+    "slug": "vine-hill-ranch-cabernet-sauvignon-napa-valley-vine-hill-ranch-vineyard-2023"
   },
   {
     "id": "01tPL0000032zP3YAI",
