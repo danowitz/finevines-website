@@ -2351,8 +2351,8 @@
     "producer": "",
     "name": "Az Agr Sordo Barolo DOCG",
     "vintage": "2021",
-    "stockQty": 6,
-    "stockCases": 5.99998,
+    "stockQty": 5,
+    "stockCases": 4.99998,
     "casePack": 6,
     "varietal": "",
     "region": "",
@@ -23874,8 +23874,8 @@
     "producer": "",
     "name": "Château Puynormand Montagne Saint Emilion les Vieilles Vignes",
     "vintage": "2022",
-    "stockQty": 36,
-    "stockCases": 35.50003,
+    "stockQty": 28,
+    "stockCases": 27.50003,
     "casePack": 12,
     "varietal": "",
     "region": "",
@@ -25559,6 +25559,7 @@
     "drinkWindow": "Drink now",
     "imagePath": "assets/img/wines/cider-farm-equinox-cider.jpg",
     "imageSource": "scraped-web",
+    "imageSourceUrl": "https://www.theciderfarm.com/product/equinox/",
     "sources": {
       "abv": "found",
       "appellation": "found",
@@ -25577,11 +25578,7 @@
     "metadataScore": 38,
     "matchConfidence": 85,
     "enrichedAt": "2026-10-29T08:26:56Z",
-    "slug": "cider-farm-equinox-cider",
-    "imageReviewStatus": "",
-    "imageReviewedAt": "",
-    "imageReviewActionId": "",
-    "imageSourceUrl": "https://www.theciderfarm.com/product/equinox/"
+    "slug": "cider-farm-equinox-cider"
   },
   {
     "id": "01tPL000009JqowYAC",
@@ -25633,10 +25630,7 @@
     "metadataScore": 38,
     "matchConfidence": 85,
     "enrichedAt": "2026-07-29T07:07:04Z",
-    "slug": "cider-farm-oak-aged-cider",
-    "imageReviewStatus": "",
-    "imageReviewedAt": "",
-    "imageReviewActionId": ""
+    "slug": "cider-farm-oak-aged-cider"
   },
   {
     "id": "01tPL00000IzimYYAR",
@@ -25670,6 +25664,7 @@
     "drinkWindow": "drink now to enjoy freshness of oak character",
     "imagePath": "assets/img/wines/cider-farm-oak-aged-cider.jpg",
     "imageSource": "scraped-web",
+    "imageSourceUrl": "https://finevines.com/producers/cider-farm",
     "sources": {
       "abv": "found",
       "appellation": "derived",
@@ -25688,11 +25683,7 @@
     "metadataScore": 38,
     "matchConfidence": 80,
     "enrichedAt": "2026-10-29T08:26:56Z",
-    "slug": "cider-farm-oak-aged-cider",
-    "imageReviewStatus": "",
-    "imageReviewedAt": "",
-    "imageReviewActionId": "",
-    "imageSourceUrl": "https://finevines.com/producers/cider-farm"
+    "slug": "cider-farm-oak-aged-cider"
   },
   {
     "id": "01tPL000009Ju1JYAS",
@@ -25744,10 +25735,7 @@
     "metadataScore": 38,
     "matchConfidence": 85,
     "enrichedAt": "2026-07-29T07:07:08Z",
-    "slug": "cider-farm-oak-aged-cider",
-    "imageReviewStatus": "",
-    "imageReviewedAt": "",
-    "imageReviewActionId": ""
+    "slug": "cider-farm-oak-aged-cider"
   },
   {
     "id": "01tPL00000CjIczYAF",
@@ -30738,8 +30726,8 @@
     "producer": "David Paige",
     "name": "Wines Eola-Amity Hills Pinot Noir",
     "vintage": "2019",
-    "stockQty": 8,
-    "stockCases": 7.24999,
+    "stockQty": 7,
+    "stockCases": 6.24999,
     "casePack": 12,
     "varietal": "Pinot Noir",
     "region": "Oregon",
@@ -59725,8 +59713,8 @@
     "producer": "",
     "name": "Domaine Jean-Marc Burgaud Morgon Ruyere",
     "vintage": "2024",
-    "stockQty": 19,
-    "stockCases": 18.83334,
+    "stockQty": 18,
+    "stockCases": 17.83334,
     "casePack": 12,
     "varietal": "",
     "region": "",
@@ -74790,8 +74778,8 @@
     "producer": "",
     "name": "Domaine Perrachon Moulin a Vent Terres Roses",
     "vintage": "2022",
-    "stockQty": 25,
-    "stockCases": 24.83334,
+    "stockQty": 24,
+    "stockCases": 23.83334,
     "casePack": 12,
     "varietal": "",
     "region": "",
