@@ -3001,10 +3001,10 @@
       "slug": "powers",
       "name": "Powers",
       "mode": "generated",
-      "fingerprint": "34816fe2db752c366120c06a33fca1fe4622102f0edcb2366dab8f97a4ca19d8",
-      "retryFingerprint": "34816fe2db752c366120c06a33fca1fe4622102f0edcb2366dab8f97a4ca19d8",
-      "retryAfter": "2026-12-26",
-      "lastError": "collection editorial \"producer/powers\" source label contains a prohibited dash or invalid UTF-8"
+      "fingerprint": "bd71622bfbe4384b1d46c0ca1aec8ddaf2f8b6192e5fd9edcdf900371e9d10de",
+      "retryFingerprint": "bd71622bfbe4384b1d46c0ca1aec8ddaf2f8b6192e5fd9edcdf900371e9d10de",
+      "retryAfter": "2027-01-02",
+      "lastError": "research JSON must contain exactly two paragraphs"
     },
     {
       "kind": "producer",
