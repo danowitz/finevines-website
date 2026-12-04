@@ -4521,7 +4521,7 @@
       "mode": "generated",
       "fingerprint": "92becf309fdc0743a5a7f7795d0f47c92b4fa1c0b624432eb274d9b446ea521b",
       "retryFingerprint": "92becf309fdc0743a5a7f7795d0f47c92b4fa1c0b624432eb274d9b446ea521b",
-      "retryAfter": "2026-12-04",
+      "retryAfter": "2027-01-03",
       "lastError": "collection editorial \"region/rhone-valley\" contains a prohibited dash or invalid UTF-8"
     },
     {
