@@ -3943,8 +3943,8 @@
       "mode": "generated",
       "fingerprint": "068c9ba4fc4c3d351fbae0199bf36967ac0c47fa00ba22a8b46d33528e952799",
       "retryFingerprint": "068c9ba4fc4c3d351fbae0199bf36967ac0c47fa00ba22a8b46d33528e952799",
-      "retryAfter": "2026-12-06",
-      "lastError": "invalid character '[' looking for beginning of object key string"
+      "retryAfter": "2027-01-05",
+      "lastError": "collection editorial \"region/bierzo\" source label contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "region",

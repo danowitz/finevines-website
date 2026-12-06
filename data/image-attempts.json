@@ -6911,9 +6911,9 @@
   "matcherVersion": "google-image-consensus-v1"
  },
  "520583": {
-  "lastAttempted": "2026-11-05T08:25:43.767Z",
-  "outcome": "miss",
-  "attempts": 1,
+  "lastAttempted": "2026-12-06T08:23:02.766Z",
+  "outcome": "imported",
+  "attempts": 3,
   "matcherVersion": "google-image-consensus-v1"
  },
  "520635*": {
@@ -9072,9 +9072,9 @@
   "matcherVersion": "google-image-consensus-v1"
  },
  "603924": {
-  "lastAttempted": "2026-11-05T08:26:06.832Z",
+  "lastAttempted": "2026-12-06T08:23:01.267Z",
   "outcome": "miss",
-  "attempts": 1,
+  "attempts": 2,
   "matcherVersion": "google-image-consensus-v1"
  },
  "604005*": {
