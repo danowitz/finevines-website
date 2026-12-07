@@ -3172,6 +3172,7 @@
       "name": "Roots",
       "mode": "generated",
       "fingerprint": "c63fd092839d9c770306280120586b1528ea2ea7d0093318f5681ba343a3996d",
+      "retryFingerprint": "9a27dc31f08a1d4be9c633e735ae002bcf954e720c20e8d66c1075c5ef6f3d1a",
       "eyebrow": "Oregon artisan producer",
       "heading": "Roots: Homegrown Willamette Valley Pinot Noir",
       "paragraphs": [
@@ -3188,7 +3189,9 @@
           "url": "https://roots.wine/vineyards"
         }
       ],
-      "reviewedAt": "2026-09-25"
+      "retryAfter": "2027-01-06",
+      "reviewedAt": "2026-09-25",
+      "lastError": "collection editorial \"producer/roots\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "producer",

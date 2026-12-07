@@ -4351,8 +4351,8 @@
     "abv": "13%",
     "bottleSize": "750ml",
     "drinkWindow": "2028–2034",
-    "imagePath": "assets/img/wines/benjamin-leroux-auxey-duresses-blanc-2024.svg",
-    "imageSource": "generated-label",
+    "imagePath": "assets/img/wines/benjamin-leroux-auxey-duresses-blanc-2024.jpg",
+    "imageSource": "scraped-web",
     "sources": {
       "abv": "found",
       "appellation": "found",
@@ -4364,14 +4364,18 @@
       "drinkWindow": "derived",
       "finish": "derived",
       "foodPairings": "found",
-      "image": "derived",
+      "image": "found",
       "palate": "found",
       "sommelierNotes": "derived"
     },
-    "metadataScore": 62,
+    "metadataScore": 69,
     "matchConfidence": 95,
     "enrichedAt": "2026-10-06T08:37:28Z",
-    "slug": "benjamin-leroux-auxey-duresses-blanc-2024"
+    "slug": "benjamin-leroux-auxey-duresses-blanc-2024",
+    "imageReviewStatus": "",
+    "imageReviewedAt": "",
+    "imageReviewActionId": "",
+    "imageSourceUrl": "https://finevines.com/wines/benjamin-leroux-auxey-duresses-blanc-2023/"
   },
   {
     "id": "01t2I000007Ql8yQAC",
@@ -23537,6 +23541,7 @@
     "drinkWindow": "3–5 years",
     "imagePath": "assets/img/wines/chateau-loumelat-blaye-cotes-de-bordeaux-rouge-2023.jpg",
     "imageSource": "scraped-web",
+    "imageSourceUrl": "https://baronfrancois.com/wines/chateau-loumelat-cuvee-jj-lesgourgues/",
     "sources": {
       "abv": "found",
       "appellation": "found",
@@ -23555,11 +23560,7 @@
     "metadataScore": 77,
     "matchConfidence": 90,
     "enrichedAt": "2026-11-05T08:25:06Z",
-    "slug": "chateau-loumelat-blaye-cotes-de-bordeaux-rouge-2023",
-    "imageReviewStatus": "",
-    "imageReviewedAt": "",
-    "imageReviewActionId": "",
-    "imageSourceUrl": "https://baronfrancois.com/wines/chateau-loumelat-cuvee-jj-lesgourgues/"
+    "slug": "chateau-loumelat-blaye-cotes-de-bordeaux-rouge-2023"
   },
   {
     "id": "01tPL00000Ctbo1YAB",
@@ -74759,8 +74760,8 @@
     ],
     "bottleSize": "750 ml",
     "drinkWindow": "6–8 years from harvest",
-    "imagePath": "assets/img/wines/domaine-paul-prieur-sancerre-pieuchaud-silex-2024.svg",
-    "imageSource": "generated-label",
+    "imagePath": "assets/img/wines/domaine-paul-prieur-sancerre-pieuchaud-silex-2024.jpg",
+    "imageSource": "scraped-web",
     "sources": {
       "abv": "missing",
       "appellation": "found",
@@ -74772,14 +74773,18 @@
       "drinkWindow": "found",
       "finish": "derived",
       "foodPairings": "derived",
-      "image": "derived",
+      "image": "found",
       "palate": "derived",
       "sommelierNotes": "derived"
     },
-    "metadataScore": 15,
+    "metadataScore": 23,
     "matchConfidence": 85,
     "enrichedAt": "2026-10-06T08:37:58Z",
-    "slug": "domaine-paul-prieur-sancerre-pieuchaud-silex-2024"
+    "slug": "domaine-paul-prieur-sancerre-pieuchaud-silex-2024",
+    "imageReviewStatus": "",
+    "imageReviewedAt": "",
+    "imageReviewActionId": "",
+    "imageSourceUrl": "https://www.pivene.com/products/paul-prieur-et-fils-sancerre-pieuchaud-silex-2022-750ml"
   },
   {
     "id": "01tPL00000GflL7YAJ",

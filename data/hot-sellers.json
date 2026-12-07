@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-06T08:22:17Z",
+  "updated": "2026-12-07T08:26:49Z",
   "windowDays": 30,
   "wines": [
     {
       "slug": "domaine-vacheron-sancerre-blanc-2024",
-      "cases": 163.1667
+      "cases": 161.50001999999998
     },
     {
       "slug": "huteau-boulanger-sancerre-laetitia-ducroux-2025",
-      "cases": 159
+      "cases": 152
     },
     {
       "slug": "domaine-de-la-villaudiere-sancerre-la-villaudiere-2025",
@@ -20,11 +20,11 @@
     },
     {
       "slug": "eden-rift-vineyards-valliant-pinot-noir-2023",
-      "cases": 62.500009999999996
+      "cases": 61
     },
     {
       "slug": "henri-bourgeois-pure-sauvignon-blanc-vin-de-pays-2025",
-      "cases": 57.24999
+      "cases": 55.24999
     }
   ]
 }
