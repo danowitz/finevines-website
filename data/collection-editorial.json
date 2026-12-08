@@ -276,9 +276,9 @@
       "slug": "bachey-legros",
       "name": "Bachey-Legros",
       "mode": "generated",
-      "fingerprint": "798f22ac348a3895a07b9a25656b8742e39bde74be57e6ea519063bb4af12de0",
-      "retryFingerprint": "798f22ac348a3895a07b9a25656b8742e39bde74be57e6ea519063bb4af12de0",
-      "retryAfter": "2026-12-24",
+      "fingerprint": "de76a0896684d8461580c61c85f74a648d9c6c8415319b90dfda69182eb10b73",
+      "retryFingerprint": "de76a0896684d8461580c61c85f74a648d9c6c8415319b90dfda69182eb10b73",
+      "retryAfter": "2027-01-07",
       "lastError": "collection editorial \"producer/bachey-legros\" contains a prohibited dash or invalid UTF-8"
     },
     {
