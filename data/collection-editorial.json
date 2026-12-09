@@ -4296,9 +4296,9 @@
       "slug": "maconnais",
       "name": "Mâconnais",
       "mode": "generated",
-      "fingerprint": "37e7a9875293eda3224102e926ac61848a18b6097f60e4e06e50146c5f5edd1e",
-      "retryFingerprint": "37e7a9875293eda3224102e926ac61848a18b6097f60e4e06e50146c5f5edd1e",
-      "retryAfter": "2026-12-22",
+      "fingerprint": "dcacde11722125e5ff0ed7ae810c8db3ff2fbda1e4adef7029f713dc00211870",
+      "retryFingerprint": "dcacde11722125e5ff0ed7ae810c8db3ff2fbda1e4adef7029f713dc00211870",
+      "retryAfter": "2027-01-08",
       "lastError": "collection editorial \"region/maconnais\" contains a prohibited dash or invalid UTF-8"
     },
     {
