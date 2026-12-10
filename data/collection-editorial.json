@@ -1732,6 +1732,7 @@
       "name": "Heritiers Comte Lafon",
       "mode": "generated",
       "fingerprint": "5b8c3826f02414a8a18f0639570c5242d79c0c7f29943b6debd6281f40191a45",
+      "retryFingerprint": "0ce6a71c018ea5d3f2869238f8fc7a5bcdd2b62e1ffad0775cf8eab46c662fd7",
       "eyebrow": "Producer Spotlight",
       "heading": "Héritiers du Comte Lafon in the Mâconnais",
       "paragraphs": [
@@ -1756,7 +1757,9 @@
           "url": "https://terroirs-des-cotes-maconnaises.vins-macon.com/en/index.html"
         }
       ],
-      "reviewedAt": "2026-08-17"
+      "retryAfter": "2027-01-09",
+      "reviewedAt": "2026-08-17",
+      "lastError": "collection editorial \"producer/heritiers-comte-lafon\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "producer",
@@ -5030,8 +5033,7 @@
       "slug": "chardonnay",
       "name": "Chardonnay",
       "mode": "generated",
-      "fingerprint": "8985e8e140bca60a9f85f27040479478892767f6c9c64c3b639352a36921735d",
-      "retryFingerprint": "d9627230121919f0f4f1edccbd5bc867abc8b972ea2aca0f61c44b2c3e58ccc5",
+      "fingerprint": "b143f47d9f9dc5897073e11c5bde073f21788f6d14ada657a556d7066e350db5",
       "eyebrow": "Varietal Focus",
       "heading": "Chardonnay: A Global Benchmark in White Wine",
       "paragraphs": [
@@ -5052,9 +5054,7 @@
           "url": "https://winefolly.com/grapes/chardonnay/"
         }
       ],
-      "retryAfter": "2026-12-13",
-      "reviewedAt": "2026-10-15",
-      "lastError": "collection editorial \"varietal/chardonnay\" contains a prohibited dash or invalid UTF-8"
+      "reviewedAt": "2026-12-10"
     },
     {
       "kind": "varietal",
