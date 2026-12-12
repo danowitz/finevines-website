@@ -3060,8 +3060,8 @@
       "mode": "generated",
       "fingerprint": "42a87a90c26f168567481ad0dc7cd9f41fd329c48248f08aaac7a87f96616671",
       "retryFingerprint": "42a87a90c26f168567481ad0dc7cd9f41fd329c48248f08aaac7a87f96616671",
-      "retryAfter": "2026-12-12",
-      "lastError": "research JSON has 219 words; expected 120 to 190"
+      "retryAfter": "2027-01-11",
+      "lastError": "invalid character '[' looking for beginning of object key string"
     },
     {
       "kind": "producer",
@@ -4649,7 +4649,7 @@
       "mode": "generated",
       "fingerprint": "1b608ee9951c53cad2478db3c0b0bb1108f2ad759204f3c2308cdd227359b3ff",
       "retryFingerprint": "1b608ee9951c53cad2478db3c0b0bb1108f2ad759204f3c2308cdd227359b3ff",
-      "retryAfter": "2026-12-12",
+      "retryAfter": "2027-01-11",
       "lastError": "collection editorial \"region/southern-rhone\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -5281,7 +5281,7 @@
       "mode": "generated",
       "fingerprint": "df995dbef1d9ded5b099de3d08eefe422845cabe1d20a5709a8b113014536a20",
       "retryFingerprint": "df995dbef1d9ded5b099de3d08eefe422845cabe1d20a5709a8b113014536a20",
-      "retryAfter": "2026-12-12",
+      "retryAfter": "2027-01-11",
       "lastError": "collection editorial \"varietal/grenache-syrah\" contains a prohibited dash or invalid UTF-8"
     },
     {
