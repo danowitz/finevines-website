@@ -119353,6 +119353,7 @@
     "drinkWindow": "2025‑2031",
     "imagePath": "assets/img/wines/raquis-los-parajes-gualtallary-2022.jpg",
     "imageSource": "scraped-web",
+    "imageSourceUrl": "https://www.raquis.ar/wines-parajes",
     "sources": {
       "abv": "found",
       "appellation": "found",
@@ -119371,11 +119372,7 @@
     "metadataScore": 46,
     "matchConfidence": 90,
     "enrichedAt": "2026-11-12T08:23:26Z",
-    "slug": "raquis-los-parajes-gualtallary-2022",
-    "imageReviewStatus": "",
-    "imageReviewedAt": "",
-    "imageReviewActionId": "",
-    "imageSourceUrl": "https://www.raquis.ar/wines-parajes"
+    "slug": "raquis-los-parajes-gualtallary-2022"
   },
   {
     "id": "01tjr000000PXlaAAG",
