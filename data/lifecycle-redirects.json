@@ -40,6 +40,7 @@
   "/wines/boigey-freres-vosne-romanee-2023/": "/wines/domaine-boigey-freres-vosne-romanee-les-jachees-2023/",
   "/wines/boigey-freres-vosne-romanee-les-jachees-2023/": "/wines/domaine-boigey-freres-vosne-romanee-les-jachees-2023/",
   "/wines/boigey-freres-vosne-romanee-les-ormes-2023/": "/wines/domaine-boigey-freres-vosne-romanee-les-ormes-2023/",
+  "/wines/bonnamy-cremant-de-loire-rose-brut/": "/portfolio/",
   "/wines/brezza-giacomo-brezza-nebbiolo-d-alba-doc-2022/": "/wines/brezza-giacomo-brezza-nebbiolo-d-alba-vigna-rosalia-doc-2022/",
   "/wines/broadley-vineyards-willamette-valley-pinot-noir-2024/": "/portfolio/",
   "/wines/bruno-bcl11-clair-morey-saint-denis-blanc-en-la-rue-de-vergy-2011/": "/wines/bruno-clair-morey-saint-denis-blanc-en-la-rue-de-vergy-2011/",
@@ -130,6 +131,7 @@
   "/wines/domaine-arnoux-pere-et-fils-bourgogne-aligote-2023/": "/portfolio/",
   "/wines/domaine-b-t-glantenay-volnay-vieilles-vignes-2022/": "/portfolio/",
   "/wines/domaine-bachey-legros-chassagne-montrachet-2022/": "/portfolio/",
+  "/wines/domaine-bachey-legros-puligny-montrachet-2023/": "/portfolio/",
   "/wines/domaine-bachey-legros-santenay-1er-cru-clos-rousseau-vieilles-vignes-2022/": "/portfolio/",
   "/wines/domaine-bachey-legros-santenay-blanc-sous-la-roche-2023/": "/portfolio/",
   "/wines/domaine-bachey-legros-santenay-vieilles-vignes-2022/": "/portfolio/",
@@ -182,6 +184,7 @@
   "/wines/domaine-des-comte-lafon-volnay-1er-cru-santenots-du-milieu-2020/": "/portfolio/",
   "/wines/domaine-des-comte-lafon-volnay-1er-cru-santenots-du-milieu-2021/": "/portfolio/",
   "/wines/domaine-des-comte-lafon-volnay-2020/": "/portfolio/",
+  "/wines/domaine-des-corbillieres-touraine-sauvignon-blanc-2025/": "/portfolio/",
   "/wines/domaine-emmanuel-darnaud-crozes-hermitage-mise-en-bouche-2023/": "/portfolio/",
   "/wines/domaine-gauby-vieilles-vignes-blanc-igp-cotes-catalane-2020/": "/portfolio/",
   "/wines/domaine-georges-noellat-vosne-romanee-1er-cru-les-beaux-monts-rouge-2015/": "/portfolio/",
@@ -412,5 +415,6 @@
   "/wines/weingut-schatzel-reh-riesling-rheinhessen/": "/portfolio/",
   "/wines/yarden-syrah-allone-habasham-vineyard-2017/": "/portfolio/",
   "/wines/yarden-wines-brut-blanc-de-blancs-2016/": "/portfolio/",
-  "/wines/yarden-wines-katzrin-cabernet-sauvignon-merlot-2020/": "/portfolio/"
+  "/wines/yarden-wines-katzrin-cabernet-sauvignon-merlot-2020/": "/portfolio/",
+  "/wines/zolo-malbec-2024/": "/portfolio/"
 }
