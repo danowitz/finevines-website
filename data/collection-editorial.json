@@ -1411,7 +1411,7 @@
       "mode": "generated",
       "fingerprint": "9de1f720b4f26e90156f0fcce6548cd16c7e1ac097be821439806967a5b0bcb8",
       "retryFingerprint": "9de1f720b4f26e90156f0fcce6548cd16c7e1ac097be821439806967a5b0bcb8",
-      "retryAfter": "2026-12-15",
+      "retryAfter": "2027-01-14",
       "lastError": "collection editorial \"producer/frank\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -2930,7 +2930,7 @@
       "mode": "generated",
       "fingerprint": "8d1f53a9bc1137450edb4fce434cee630006a2a05e6dc4868febd63bcda16eb0",
       "retryFingerprint": "8d1f53a9bc1137450edb4fce434cee630006a2a05e6dc4868febd63bcda16eb0",
-      "retryAfter": "2026-12-15",
+      "retryAfter": "2027-01-14",
       "lastError": "collection editorial \"producer/pierre-morey\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -4143,7 +4143,7 @@
       "mode": "generated",
       "fingerprint": "2a95367122fc6f8044ae4269c69402294994599d9e62d427193fea1fcf65002f",
       "retryFingerprint": "2a95367122fc6f8044ae4269c69402294994599d9e62d427193fea1fcf65002f",
-      "retryAfter": "2026-12-15",
+      "retryAfter": "2027-01-14",
       "lastError": "collection editorial \"region/cote-de-beaune\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -4779,8 +4779,8 @@
       "mode": "generated",
       "fingerprint": "05b43c7cc0ed977532c841c1af6c7370e173e0c3fe6ebfa0b3901857939ccb95",
       "retryFingerprint": "05b43c7cc0ed977532c841c1af6c7370e173e0c3fe6ebfa0b3901857939ccb95",
-      "retryAfter": "2026-12-15",
-      "lastError": "research JSON must contain exactly two paragraphs"
+      "retryAfter": "2027-01-14",
+      "lastError": "collection editorial \"varietal/aligote\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "varietal",
@@ -5840,9 +5840,23 @@
       "name": "Shiraz",
       "mode": "generated",
       "fingerprint": "050c054061a3f6deffb53129b2add9d69559f0d882f3811689b737580f32580e",
-      "retryFingerprint": "050c054061a3f6deffb53129b2add9d69559f0d882f3811689b737580f32580e",
-      "retryAfter": "2026-12-15",
-      "lastError": "collection editorial \"varietal/shiraz\" contains a prohibited dash or invalid UTF-8"
+      "eyebrow": "Varietal Spotlight",
+      "heading": "Shiraz",
+      "paragraphs": [
+        "Shiraz, the New World name for Syrah, is a red grape with its origins in France’s Rhône Valley. DNA testing revealed its parent varieties as Dureza and Mondeuse Blanche, confirming its Rhône heritage ([fps.ucdavis.edu](https://fps.ucdavis.edu/FGRfamilies.cfm?varietyid=1400\u0026utm_source=openai)). That French lineage endures today as producers around the world grow it. In California it typically yields deeply colored, full-bodied wines with blackberry, cassis, black pepper, smoky bacon and leather notes ([wineinstitute.org](https://wineinstitute.org/our-industry/statistics/wine-fact-sheets/syrah?utm_source=openai)). Warm sites in regions like Australia frequently yield richer, more ripe, plush styles marked by dark fruit, spice and softer tannins ([wine-searcher.com](https://www.wine-searcher.com/grape-1112-shiraz-and-syrah?utm_source=openai)).",
+        "Shiraz stands out for its stylistic versatility, responding distinctly to climate and winemaking choices. In warmer climates the wines often deliver jammy dark-fruit flavors with chocolate, plum, and pepper overtones, powerful structure and approachable texture ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/c28c6566-725d-0048-c076-bd0fa28fb4a9/bf8ea183-b634-465c-a342-dac2b0f36abf/AWD_Foundations_ConsumerGuide.pdf?utm_source=openai#page=57)). In contrast, cooler regions lean toward more medium-bodied expressions defined by savory complexity, pepper presence, elegant structure, and finer tannins ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/c28c6566-725d-0048-c076-bd0fa28fb4a9/bf8ea183-b634-465c-a342-dac2b0f36abf/AWD_Foundations_ConsumerGuide.pdf?utm_source=openai#page=57)). For FineVines that carries a California Shiraz from Black Ridge, this grape brings the richness, intensity, and spice-driven profile that is rewarding now and can develop layered nuance with time."
+      ],
+      "sources": [
+        {
+          "label": "Wine Institute on California Syrah/Shiraz",
+          "url": "https://wineinstitute.org/our-industry/statistics/wine-fact-sheets/syrah"
+        },
+        {
+          "label": "Australian Wine Foundations Consumer Guide",
+          "url": "https://assets-us-01.kc-usercontent.com/.../AWD_Foundations_ConsumerGuide.pdf"
+        }
+      ],
+      "reviewedAt": "2026-12-15"
     },
     {
       "kind": "varietal",
