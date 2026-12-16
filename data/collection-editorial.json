@@ -3740,10 +3740,10 @@
       "slug": "vine-hill-ranch",
       "name": "Vine Hill Ranch",
       "mode": "generated",
-      "fingerprint": "1ede2bb60bcc53945dd39769a3bb914ea4f5f6273f27e0e3f06d3a2e89396e45",
-      "retryFingerprint": "1ede2bb60bcc53945dd39769a3bb914ea4f5f6273f27e0e3f06d3a2e89396e45",
-      "retryAfter": "2027-01-13",
-      "lastError": "research JSON has 201 words; expected 120 to 190"
+      "fingerprint": "64a8f3282989fdee6b548316e9b5f9d1a1f277a45c8e5d23ff8598a210f02e24",
+      "retryFingerprint": "64a8f3282989fdee6b548316e9b5f9d1a1f277a45c8e5d23ff8598a210f02e24",
+      "retryAfter": "2027-01-15",
+      "lastError": "research JSON has 249 words; expected 120 to 190"
     },
     {
       "kind": "producer",

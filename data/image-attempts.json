@@ -5047,7 +5047,13 @@
   "matcherVersion": "google-image-consensus-v1"
  },
  "504624*": {
-  "lastAttempted": "2026-09-23T04:35:46.763Z",
+  "lastAttempted": "2026-12-16T08:29:08.045Z",
+  "outcome": "imported",
+  "attempts": 3,
+  "matcherVersion": "google-image-consensus-v1"
+ },
+ "504625*": {
+  "lastAttempted": "2026-12-16T08:29:05.211Z",
   "outcome": "miss",
   "attempts": 1,
   "matcherVersion": "google-image-consensus-v1"
@@ -7343,6 +7349,12 @@
   "outcome": "imported",
   "attempts": 1
  },
+ "521574": {
+  "lastAttempted": "2026-12-16T08:29:07.932Z",
+  "outcome": "imported",
+  "attempts": 2,
+  "matcherVersion": "google-image-consensus-v1"
+ },
  "522318": {
   "lastAttempted": "2026-11-23T09:28:03.079Z",
   "outcome": "imported",
@@ -7799,6 +7811,12 @@
   "outcome": "imported",
   "attempts": 1
  },
+ "532619": {
+  "lastAttempted": "2026-12-16T08:29:07.976Z",
+  "outcome": "imported",
+  "attempts": 2,
+  "matcherVersion": "google-image-consensus-v1"
+ },
  "532813": {
   "lastAttempted": "2026-11-23T09:00:00.932Z",
   "outcome": "miss",
@@ -8112,6 +8130,30 @@
   "lastAttempted": "2026-09-23T04:41:53.005Z",
   "outcome": "imported",
   "attempts": 2,
+  "matcherVersion": "google-image-consensus-v1"
+ },
+ "540436*": {
+  "lastAttempted": "2026-12-16T08:27:44.232Z",
+  "outcome": "miss",
+  "attempts": 1,
+  "matcherVersion": "google-image-consensus-v1"
+ },
+ "540437": {
+  "lastAttempted": "2026-12-16T08:27:44.225Z",
+  "outcome": "miss",
+  "attempts": 1,
+  "matcherVersion": "google-image-consensus-v1"
+ },
+ "540438*": {
+  "lastAttempted": "2026-12-16T08:29:08.025Z",
+  "outcome": "imported",
+  "attempts": 2,
+  "matcherVersion": "google-image-consensus-v1"
+ },
+ "540439": {
+  "lastAttempted": "2026-12-16T08:27:10.916Z",
+  "outcome": "miss",
+  "attempts": 1,
   "matcherVersion": "google-image-consensus-v1"
  },
  "540486*": {
@@ -8449,6 +8491,12 @@
   "attempts": 2,
   "matcherVersion": "google-image-consensus-v1"
  },
+ "553009": {
+  "lastAttempted": "2026-12-16T08:29:07.895Z",
+  "outcome": "imported",
+  "attempts": 2,
+  "matcherVersion": "google-image-consensus-v1"
+ },
  "553101": {
   "lastAttempted": "2026-11-30T08:28:35.362Z",
   "outcome": "miss",
@@ -8459,6 +8507,18 @@
   "lastAttempted": "2026-11-30T08:28:35.362Z",
   "outcome": "miss",
   "attempts": 2,
+  "matcherVersion": "google-image-consensus-v1"
+ },
+ "553104": {
+  "lastAttempted": "2026-12-16T08:28:44.302Z",
+  "outcome": "miss",
+  "attempts": 1,
+  "matcherVersion": "google-image-consensus-v1"
+ },
+ "553105": {
+  "lastAttempted": "2026-12-16T08:28:12.679Z",
+  "outcome": "miss",
+  "attempts": 1,
   "matcherVersion": "google-image-consensus-v1"
  },
  "554050": {
@@ -8905,9 +8965,9 @@
   "matcherVersion": "google-image-consensus-v1"
  },
  "603405*": {
-  "lastAttempted": "2026-08-13T23:38:40.267Z",
-  "outcome": "imported",
-  "attempts": 5,
+  "lastAttempted": "2026-12-16T08:27:10.910Z",
+  "outcome": "miss",
+  "attempts": 6,
   "matcherVersion": "google-image-consensus-v1"
  },
  "603406*": {
@@ -9095,6 +9155,12 @@
   "lastAttempted": "2026-08-13T21:24:24.923Z",
   "outcome": "imported",
   "attempts": 10,
+  "matcherVersion": "google-image-consensus-v1"
+ },
+ "603744": {
+  "lastAttempted": "2026-12-16T08:29:07.812Z",
+  "outcome": "imported",
+  "attempts": 2,
   "matcherVersion": "google-image-consensus-v1"
  },
  "603917": {
