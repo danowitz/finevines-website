@@ -1029,7 +1029,7 @@
       "mode": "generated",
       "fingerprint": "1237229d7e4694bbd2a095e6bcc20127ffd130c1b60cb38ff4447e948deb9b89",
       "retryFingerprint": "1237229d7e4694bbd2a095e6bcc20127ffd130c1b60cb38ff4447e948deb9b89",
-      "retryAfter": "2026-12-17",
+      "retryAfter": "2027-01-16",
       "lastError": "collection editorial \"producer/david-paige\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -3730,10 +3730,10 @@
       "slug": "villa-creek",
       "name": "Villa Creek",
       "mode": "generated",
-      "fingerprint": "4ed109cb8e44b709d13fb90efb3d86785846e89fee7ad69242517f3d71da16f5",
-      "retryFingerprint": "4ed109cb8e44b709d13fb90efb3d86785846e89fee7ad69242517f3d71da16f5",
-      "retryAfter": "2026-12-25",
-      "lastError": "research JSON has 230 words; expected 120 to 190"
+      "fingerprint": "7592e2f77f635e9ab4ddb61add3a4196870f698d40e87b43b91eaa0de7bb4769",
+      "retryFingerprint": "7592e2f77f635e9ab4ddb61add3a4196870f698d40e87b43b91eaa0de7bb4769",
+      "retryAfter": "2027-01-16",
+      "lastError": "invalid character '[' looking for beginning of object key string"
     },
     {
       "kind": "producer",
@@ -4391,8 +4391,8 @@
       "mode": "generated",
       "fingerprint": "66e2eadb1101a39699c26adaca61207d4e45dee1a120446402b6bfa9f0612802",
       "retryFingerprint": "66e2eadb1101a39699c26adaca61207d4e45dee1a120446402b6bfa9f0612802",
-      "retryAfter": "2026-12-17",
-      "lastError": "collection editorial \"region/napa-valley\" contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-16",
+      "lastError": "invalid character '[' looking for beginning of object key string"
     },
     {
       "kind": "region",
@@ -4877,8 +4877,8 @@
       "mode": "generated",
       "fingerprint": "5beb9cb5ba7a58af1f1ecdeed5a42844cfbf3acf22ae64446b74ed0d586a57f2",
       "retryFingerprint": "5beb9cb5ba7a58af1f1ecdeed5a42844cfbf3acf22ae64446b74ed0d586a57f2",
-      "retryAfter": "2026-12-17",
-      "lastError": "collection editorial \"varietal/blend\" source label contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-16",
+      "lastError": "collection editorial \"varietal/blend\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "varietal",
@@ -5729,9 +5729,9 @@
       "slug": "sauvignon-blanc",
       "name": "Sauvignon Blanc",
       "mode": "generated",
-      "fingerprint": "18e6ef349ab7c84ca77c6f73d019bf3560c9b2a863f0d00f16f761093c34d1a6",
-      "retryFingerprint": "18e6ef349ab7c84ca77c6f73d019bf3560c9b2a863f0d00f16f761093c34d1a6",
-      "retryAfter": "2026-12-24",
+      "fingerprint": "6b0bd78de228f46e8df6c2f6ea1b0f54d5c0c34c908a871bbd77454c462b4830",
+      "retryFingerprint": "6b0bd78de228f46e8df6c2f6ea1b0f54d5c0c34c908a871bbd77454c462b4830",
+      "retryAfter": "2027-01-16",
       "lastError": "collection editorial \"varietal/sauvignon-blanc\" contains a prohibited dash or invalid UTF-8"
     },
     {
