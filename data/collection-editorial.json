@@ -2229,9 +2229,23 @@
       "name": "Loumelat",
       "mode": "generated",
       "fingerprint": "9eb0dee2b4d9a73e20eba9420d337e93dd0f6b5825f967d0916d08005e698813",
-      "retryFingerprint": "9eb0dee2b4d9a73e20eba9420d337e93dd0f6b5825f967d0916d08005e698813",
-      "retryAfter": "2026-12-18",
-      "lastError": "collection editorial \"producer/loumelat\" contains a prohibited dash or invalid UTF-8"
+      "eyebrow": "Producer Spotlight",
+      "heading": "Château Loumelat from Blaye Côtes de Bordeaux",
+      "paragraphs": [
+        "Château Loumelat is a family‑owned estate in Blaye Côtes de Bordeaux, in the right bank of Bordeaux, in continuous possession of the Mariochaud family since 1778. Today it operates under the technical guidance of the Lesgourgues family, a partnership rooted in shared values of sustainable viticulture and respect for terroir ([avenuedesvins.fr](https://www.avenuedesvins.fr/fr/shop/chateau-loumelat-famille-lesgourgues?utm_source=openai)). The vineyard covers some 49 hectares planted on argilo‑sandy and clay‑limestone soils, with 11 hectares dedicated to white varieties on the “Champ des Pins” parcel and the remainder for reds on “L’Oumelat” ([avenuedesvins.fr](https://www.avenuedesvins.fr/fr/shop/chateau-loumelat-famille-lesgourgues?utm_source=openai)).",
+        "The château’s dry white is made from 100 percent Sauvignon Blanc, farmed on an average vine age of around 23 to 32 years. The juice undergoes cold systolic practices such as cold maceration for six hours, cold clarification, and fermentation in controlled temperatures, followed by aging on fine lees ([vins-fr.com](https://www.vins-fr.com/bordeaux/maison-leda/?vin=chateau-loumelat-2023-blanc\u0026utm_source=openai)). The resulting wine is defined by a pale yellow‑green hue, expressive aromas of citrus and white flowers, and a harmonious palate with freshness, texture, and mineral detail ([indigo-vins-champagnes.fr](https://indigo-vins-champagnes.fr/catalogue/loumelat-bordeaux-blanc/?utm_source=openai))."
+      ],
+      "sources": [
+        {
+          "label": "Château Loumelat estate and terroir from Avenue des Vins",
+          "url": "https://www.avenuedesvins.fr/fr/shop/chateau-loumelat-famille-lesgourgues"
+        },
+        {
+          "label": "Technical details of Loumelat white from Vins‑fr / Maison Leda",
+          "url": "https://www.vins-fr.com/bordeaux/maison-leda"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
     },
     {
       "kind": "producer",
@@ -3959,8 +3973,8 @@
       "mode": "generated",
       "fingerprint": "f871fe3587b3cd37b906872e0a20747e0e4d1051ee6e874a5f7311de490cbb02",
       "retryFingerprint": "f871fe3587b3cd37b906872e0a20747e0e4d1051ee6e874a5f7311de490cbb02",
-      "retryAfter": "2026-12-18",
-      "lastError": "collection editorial \"region/bordeaux\" source label contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-17",
+      "lastError": "research JSON has 193 words; expected 120 to 190"
     },
     {
       "kind": "region",
@@ -4051,9 +4065,9 @@
       "slug": "california",
       "name": "California",
       "mode": "generated",
-      "fingerprint": "e2616cbd387c6ae01f3a27449f2e8ecce1b4533dd142de694e24bd9e8198fcf9",
-      "retryFingerprint": "e2616cbd387c6ae01f3a27449f2e8ecce1b4533dd142de694e24bd9e8198fcf9",
-      "retryAfter": "2026-12-22",
+      "fingerprint": "3619ed05f476481db231ca3e906175daebf0d88f11b0bd11a28acfe966a39f62",
+      "retryFingerprint": "3619ed05f476481db231ca3e906175daebf0d88f11b0bd11a28acfe966a39f62",
+      "retryAfter": "2027-01-17",
       "lastError": "collection editorial \"region/california\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -5593,10 +5607,24 @@
       "slug": "pinot-noir",
       "name": "Pinot Noir",
       "mode": "generated",
-      "fingerprint": "c19dc5799f76da78dc6c9424231e499132d866ab8ee7bd8e204239739fd4f761",
-      "retryFingerprint": "c19dc5799f76da78dc6c9424231e499132d866ab8ee7bd8e204239739fd4f761",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"varietal/pinot-noir\" contains a prohibited dash or invalid UTF-8"
+      "fingerprint": "3c51b4097961f2291d9eff0dffa01b6266403fa9a4b020b6d4e16e6ec1c4ee92",
+      "eyebrow": "Varietal Focus",
+      "heading": "Understanding Pinot Noir",
+      "paragraphs": [
+        "Pinot Noir is one of the world’s most expressive and lineage-rich grape varieties. Native to Burgundy, France, it was first noted in documents around 1375 under the name “Plant Fin” and remains defined by its sensitivity to terroir, fragile thin skins, low yields, and compact, pine‑cone shaped clusters ([bourgogne-wines.com](https://www.bourgogne-wines.com/wine-and-terroir/our-grape-varietals-our-colors/pinot-noir/the-bourgogne-wine-region-birthplace-of-the-pinot-noir-varietal%2C2798%2C10603.html?utm_source=openai)). Its wines are typically light to medium in body, with refined tannins, bright acidity, and subtle aromas of red cherry, raspberry, and often an earthy or savory undertone ([wine.com](https://www.wine.com/content/article/pinot-noir-varieties?utm_source=openai)).",
+        "Pinot Noir’s clarity of expression allows it to reflect its growing environment with remarkable precision. In Burgundy, its ancestral home, it tends toward savory complexity, red fruit, mushroom or forest‑floor notes, and elegant structure ([bourgogne-wines.com](https://www.bourgogne-wines.com/wine-and-terroir/our-grape-varietals-our-colors/pinot-noir/the-bourgogne-wine-region-birthplace-of-the-pinot-noir-varietal%2C2798%2C10603.html?utm_source=openai)). In Oregon’s Willamette Valley, it often manifests lively cranberry and pomegranate fruit with cola spice and earthiness ([wine.com](https://www.wine.com/content/article/pinot-noir-regions?utm_source=openai)). In New Zealand, Central Otago produces richer, darker‑fruited, spice‑tinged Pinot, while Marlborough leans toward brighter, floral and red‑berry freshness ([wine.com](https://www.wine.com/content/article/pinot-noir-varieties?utm_source=openai))."
+      ],
+      "sources": [
+        {
+          "label": "Wine Institute: Pinot Noir varietal",
+          "url": "https://wineinstitute.org/our-industry/statistics/wine-fact-sheets/pinot-noir/"
+        },
+        {
+          "label": "Bourgogne Wines: Pinot Noir origins",
+          "url": "https://www.bourgogne-wines.com/wine-and-terroir/our-grape-varietals-our-colors/pinot-noir/the-bourgogne-wine-region-birthplace-of-the-pinot-noir-varietal,2798,10603.html"
+        }
+      ],
+      "reviewedAt": "2026-12-18"
     },
     {
       "kind": "varietal",
