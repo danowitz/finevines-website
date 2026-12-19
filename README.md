@@ -262,6 +262,17 @@ every push and pull request: build, `go test ./...`, the Node unit tests, and a
 mock-mode (`FINEVINES_SF_MOCK`) pipeline run that never touches Salesforce,
 OpenAI or Bunny.net.
 
+### Production sitemap checks
+
+After a canonical production publish, the workflow compares the public sitemap
+and robots.txt to the build and checks that every newly advertised URL returns
+HTTP 200 HTML without a redirect. If the prior sitemap could not be read, it
+checks all advertised URLs instead. A failed verification is reported by the
+normal pipeline failure alert; it does not prevent commit-back or review receipts
+after a successful upload. This does not call Google. A Search Console property
+owner can submit https://finevines.com/sitemap.xml once and inspect its Last read
+and Status in the Sitemaps report.
+
 ### Secrets to configure
 
 All are GitHub Actions **repository** secrets (Settings → Secrets and variables →
