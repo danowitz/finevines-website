@@ -366,7 +366,7 @@
       "mode": "generated",
       "fingerprint": "43b3bceb2925994c401aaff209e2f8f262bd89cd963efbbad82dd780e4b2c9d1",
       "retryFingerprint": "43b3bceb2925994c401aaff209e2f8f262bd89cd963efbbad82dd780e4b2c9d1",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"producer/benjamin-leroux\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -564,7 +564,7 @@
       "mode": "generated",
       "fingerprint": "9984d7570a95ebf2b8664595530f578d4bcae65681823648777ae28b3d5dcd55",
       "retryFingerprint": "9984d7570a95ebf2b8664595530f578d4bcae65681823648777ae28b3d5dcd55",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"producer/bruno-clair\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -985,7 +985,7 @@
       "mode": "generated",
       "fingerprint": "9b57476c0cb7f9f421bf419fb1c5aa9fad9a8e367414df18d40f4f652e194ee3",
       "retryFingerprint": "9b57476c0cb7f9f421bf419fb1c5aa9fad9a8e367414df18d40f4f652e194ee3",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"producer/damoy\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -995,7 +995,7 @@
       "mode": "generated",
       "fingerprint": "647713d3f4723910bffcbeb1640416641d740cc9c3c9d9b0b2af5d75b69a6a57",
       "retryFingerprint": "647713d3f4723910bffcbeb1640416641d740cc9c3c9d9b0b2af5d75b69a6a57",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"producer/daniel-bouland\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -1106,9 +1106,23 @@
       "name": "Domaine Georges Noellat",
       "mode": "generated",
       "fingerprint": "5c3a7f6504335b1e128f9d958e3ccb75020fc67489259650e7472a630f2d51e3",
-      "retryFingerprint": "5c3a7f6504335b1e128f9d958e3ccb75020fc67489259650e7472a630f2d51e3",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"producer/domaine-georges-noellat\" contains a prohibited dash or invalid UTF-8"
+      "eyebrow": "A Storied Burgundian Legacy",
+      "heading": "Domaine Georges Noëllat: Tradition and Terroir in Vosne‑Romanée",
+      "paragraphs": [
+        "Domaine Georges Noëllat traces a distinguished lineage in the heart of Burgundy, rooted in Vosne‑Romanée. The estate was founded by Georges Noëllat, nephew of Charles Noëllat of Vosne‑Romanée renown; this familial legacy set the foundation for vineyards that would later contribute to the formation of Domaine Leroy ([skurnik.com](https://www.skurnik.com/producer/domaine-georges-noellat/?utm_source=openai)). After several generations, stewardship passed to Maxime Cheurlin in 2010, when aged just twenty, marking a turning point in the domaine’s evolution ([skurnik.com](https://www.skurnik.com/producer/domaine-georges-noellat/?utm_source=openai)).",
+        "Today the estate spans approximately five to ten hectares across premier and grand crus of Vosne‑Romanée, Nuits‑Saint‑Georges and neighboring villages, with vines that include pre‑World War II plantings ([skurnik.com](https://www.skurnik.com/producer/domaine-georges-noellat/?utm_source=openai)). Maxime’s winemaking reflects a respect for terroir and restraint in technique: hand‑harvesting, indigenous yeasts, gentle infusion rather than aggressive extraction, and varying use of oak so that the purity of Pinot Noir remains front and center ([skurnik.com](https://www.skurnik.com/producer/domaine-georges-noellat/?utm_source=openai))."
+      ],
+      "sources": [
+        {
+          "label": "Skurnik Wines \u0026 Spirits on Domaine Georges Noëllat history and methods",
+          "url": "https://www.skurnik.com/producer/domaine-georges-noellat/"
+        },
+        {
+          "label": "Grands Bourgognes profile of Domaine Georges Noëllat history and terroir",
+          "url": "https://grandsbourgognes.com/fr/les-domaines/bourgogne/georges-noellat-466"
+        }
+      ],
+      "reviewedAt": "2026-12-24"
     },
     {
       "kind": "producer",
@@ -1331,8 +1345,8 @@
       "mode": "generated",
       "fingerprint": "0d7ac4d16e1487dcb52b47780034b3a070bae7450187f539946a384e6c1cd7c5",
       "retryFingerprint": "0d7ac4d16e1487dcb52b47780034b3a070bae7450187f539946a384e6c1cd7c5",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"producer/felton-road\" contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-23",
+      "lastError": "collection editorial \"producer/felton-road\" source label contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "producer",
@@ -1505,8 +1519,8 @@
       "mode": "generated",
       "fingerprint": "42e4dacb4bbb0f66382955243bd24d4775a0bdd99aaf68fd40e16198b6609d83",
       "retryFingerprint": "42e4dacb4bbb0f66382955243bd24d4775a0bdd99aaf68fd40e16198b6609d83",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"producer/gerard-mugneret\" contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-23",
+      "lastError": "invalid character ':' after array element"
     },
     {
       "kind": "producer",
@@ -2220,8 +2234,8 @@
       "mode": "generated",
       "fingerprint": "9a5a5961a84cf1b4a13cc2fb6661a6960d068a0035e9bb9b7f216af017b41bdb",
       "retryFingerprint": "9a5a5961a84cf1b4a13cc2fb6661a6960d068a0035e9bb9b7f216af017b41bdb",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"producer/lignier-michelot\" contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-23",
+      "lastError": "invalid character '[' looking for beginning of object key string"
     },
     {
       "kind": "producer",
@@ -2338,8 +2352,8 @@
       "mode": "generated",
       "fingerprint": "fde9d2fd6f9d09c8957484935638a9b539ccd085b32dfa342d0dd77b52b7b7c2",
       "retryFingerprint": "fde9d2fd6f9d09c8957484935638a9b539ccd085b32dfa342d0dd77b52b7b7c2",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"producer/marcel-deiss\" contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-23",
+      "lastError": "research JSON must contain exactly two paragraphs"
     },
     {
       "kind": "producer",
@@ -3084,8 +3098,8 @@
       "mode": "generated",
       "fingerprint": "8834de03803fb5b75124b6a3550352be75b71a2282827671a002afadda9b3fa8",
       "retryFingerprint": "8834de03803fb5b75124b6a3550352be75b71a2282827671a002afadda9b3fa8",
-      "retryAfter": "2026-12-24",
-      "lastError": "research JSON has 204 words; expected 120 to 190"
+      "retryAfter": "2027-01-23",
+      "lastError": "collection editorial \"producer/rapet\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "producer",
@@ -3170,8 +3184,8 @@
       "mode": "generated",
       "fingerprint": "e0f612c1a101062d88b6c1175fcfa5ba6ad56b3dae3fed124c59dcc909468e02",
       "retryFingerprint": "e0f612c1a101062d88b6c1175fcfa5ba6ad56b3dae3fed124c59dcc909468e02",
-      "retryAfter": "2026-12-24",
-      "lastError": "invalid character ':' after array element"
+      "retryAfter": "2027-01-23",
+      "lastError": "collection editorial \"producer/rocca-di-montegrossi\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "producer",
@@ -3776,8 +3790,8 @@
       "mode": "generated",
       "fingerprint": "fd3dde32e10601c89fb233ed76192b214720df77e16a84cf0145793e3d399017",
       "retryFingerprint": "fd3dde32e10601c89fb233ed76192b214720df77e16a84cf0145793e3d399017",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"producer/weingut-fx-pichler\" contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-23",
+      "lastError": "invalid character '[' looking for beginning of object key string"
     },
     {
       "kind": "producer",
@@ -4095,8 +4109,8 @@
       "mode": "generated",
       "fingerprint": "6f4169dcd2e5e794fa8ac8d70f936a7462180a05a825bcb0b96e6f9b262fc5a2",
       "retryFingerprint": "6f4169dcd2e5e794fa8ac8d70f936a7462180a05a825bcb0b96e6f9b262fc5a2",
-      "retryAfter": "2026-12-24",
-      "lastError": "invalid character '[' looking for beginning of object key string"
+      "retryAfter": "2027-01-23",
+      "lastError": "collection editorial \"region/california-napa-valley\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "region",
@@ -4453,8 +4467,8 @@
       "mode": "generated",
       "fingerprint": "98ef65bec2e01554a385284359d52277f25022932302886bd2eb5399c0fd2c9a",
       "retryFingerprint": "98ef65bec2e01554a385284359d52277f25022932302886bd2eb5399c0fd2c9a",
-      "retryAfter": "2026-12-24",
-      "lastError": "invalid character ':' after array element"
+      "retryAfter": "2027-01-23",
+      "lastError": "research JSON has 252 words; expected 120 to 190"
     },
     {
       "kind": "region",
@@ -4601,7 +4615,7 @@
       "mode": "generated",
       "fingerprint": "386f7a725ed7207e7ad47e877edf8c2ce2fadc4aed6ac6e4d7a699b711085c2a",
       "retryFingerprint": "386f7a725ed7207e7ad47e877edf8c2ce2fadc4aed6ac6e4d7a699b711085c2a",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"region/ribera-del-duero\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -4819,8 +4833,8 @@
       "mode": "generated",
       "fingerprint": "8f99ffd5662cb0814382a8b1d62090f3c32587ee2d6830a0b9a059097711cf90",
       "retryFingerprint": "8f99ffd5662cb0814382a8b1d62090f3c32587ee2d6830a0b9a059097711cf90",
-      "retryAfter": "2026-12-24",
-      "lastError": "research JSON must contain exactly two paragraphs"
+      "retryAfter": "2027-01-23",
+      "lastError": "collection editorial \"varietal/alicante-bouschet\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "varietal",
@@ -4839,7 +4853,7 @@
       "mode": "generated",
       "fingerprint": "485e92fd8817d703889ef724f50bcc3d55701914d075a680f617df9ee9efffe4",
       "retryFingerprint": "485e92fd8817d703889ef724f50bcc3d55701914d075a680f617df9ee9efffe4",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/alvarinho\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -4916,9 +4930,23 @@
       "name": "Blanc",
       "mode": "generated",
       "fingerprint": "9176daf9e5d718a551811c820ffbc3a3f6996b989ab807800158742402e4bc85",
-      "retryFingerprint": "9176daf9e5d718a551811c820ffbc3a3f6996b989ab807800158742402e4bc85",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"varietal/blanc\" contains a prohibited dash or invalid UTF-8"
+      "eyebrow": "Northern Rhône Blanc",
+      "heading": "Marsanne‑led Blanc from Domaine Courbis in Saint‑Joseph",
+      "paragraphs": [
+        "In the northern Rhône, Blanc wines are predominantly anchored by Marsanne, often blended with Roussanne to balance richness with aromatics. Marsanne brings body, nutty tones, and subtle white fruit, while Roussanne contributes floral lift, yellow fruit, and spice. Both varieties are permitted in Saint‑Joseph AOC, and together they define the region’s white style with textural generosity and aromatic precision ([en.wikipedia.org](https://en.wikipedia.org/wiki/Roussanne?utm_source=openai)).",
+        "Domaine Courbis, a multigenerational estate in Châteaubourg, crafts its Saint‑Joseph Blanc from steep, granite and limestone terraces. Under Laurent and Dominique Courbis, the wine is typically fermented in stainless steel and barrels, with partial oak and bâtonnage to add depth without masking freshness. The resulting wine displays purity and minerality with notes of stone fruit, floral nuance, and a lively, refined texture ([rhonevignobles.fr](https://www.rhonevignobles.fr/en/domaines_caves/domaine-courbis/?utm_source=openai))."
+      ],
+      "sources": [
+        {
+          "label": "Courbis / Rhône terroir and vineyard setup",
+          "url": "https://www.rhonevignobles.fr/en/domaines_caves/domaine-courbis/"
+        },
+        {
+          "label": "Saint‑Joseph Blanc winemaking \u0026 style",
+          "url": "https://vincod.com/W2L2BF/get/tech-sheet/3731PY2VNB#page=1"
+        }
+      ],
+      "reviewedAt": "2026-12-24"
     },
     {
       "kind": "varietal",
@@ -5011,8 +5039,8 @@
       "mode": "generated",
       "fingerprint": "0ccda35b6b7c7b185e858e6ef840e9ac4eb8f47c78a644734618e838c2fc14f8",
       "retryFingerprint": "0ccda35b6b7c7b185e858e6ef840e9ac4eb8f47c78a644734618e838c2fc14f8",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"varietal/cabernet-malbec\" contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-23",
+      "lastError": "invalid character '[' looking for beginning of object key string"
     },
     {
       "kind": "varietal",
@@ -5041,7 +5069,7 @@
       "mode": "generated",
       "fingerprint": "43070b30ecd118bb9ae0699c73e53f741266b5645c79abb7fba644236d62649f",
       "retryFingerprint": "43070b30ecd118bb9ae0699c73e53f741266b5645c79abb7fba644236d62649f",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/cabernet-sauvignon\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -5075,8 +5103,8 @@
       "mode": "generated",
       "fingerprint": "eeed02ef0efe73f9750a32c61c569240857312fbf94da1488db4924968a1dfa2",
       "retryFingerprint": "eeed02ef0efe73f9750a32c61c569240857312fbf94da1488db4924968a1dfa2",
-      "retryAfter": "2026-12-24",
-      "lastError": "invalid character ':' after array element"
+      "retryAfter": "2027-01-23",
+      "lastError": "collection editorial \"varietal/carignane\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "varietal",
@@ -5157,8 +5185,8 @@
       "mode": "generated",
       "fingerprint": "b4bea712b8db4f95136dd20fbe45c711bfae033aacc32a1339582720af7245d9",
       "retryFingerprint": "b4bea712b8db4f95136dd20fbe45c711bfae033aacc32a1339582720af7245d9",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"varietal/cortese\" source label contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-23",
+      "lastError": "collection editorial \"varietal/cortese\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "varietal",
@@ -5166,9 +5194,23 @@
       "name": "Erbaluce",
       "mode": "generated",
       "fingerprint": "4fe254cda2d9871678c25e19f55a354e2d6a4ffa5b85fbcfc265471988bec88f",
-      "retryFingerprint": "4fe254cda2d9871678c25e19f55a354e2d6a4ffa5b85fbcfc265471988bec88f",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"varietal/erbaluce\" contains a prohibited dash or invalid UTF-8"
+      "eyebrow": "An elegant Piedmontese white",
+      "heading": "Erbaluce in Focus",
+      "paragraphs": [
+        "Erbaluce is a distinctive white grape native to the Canavese hills of northern Piedmont, where it first appeared in a 1606 reference to “Erbalus” in a treatise on Turin’s mountain wines ([ivinidelpiemonte.com](https://www.ivinidelpiemonte.com/en/vini-e-territorio/vini/erbaluce/?utm_source=openai)). It thrives on the glacial soils of the Serra d’Ivrea amphitheater, producing a wine profile defined by pronounced acidity, a mineral spine and a copper‑gold hue at maturity ([lamasera.it](https://www.lamasera.it/en/erbaluce/?utm_source=openai)). Under the prestigious Erbaluce di Caluso appellation, it is vinified into still, Metodo Classico sparklings, and richly textured passito wines, each style showing the grape’s capacity for finesse and ageing ([old.visitpiemonte.com](https://old.visitpiemonte.com/en/taste/land-exceptional-wine/erbaluce-2023-grape-variety-year?utm_source=openai)).",
+        "FineVines currently offers a single expression of this grape in the collection, produced by Bianchi from Piedmont’s Colline Novaresi zone. This still Erbaluce reflects the grape’s clarity and zesty lift, guiding buyers to explore its vibrant potential as both a solo varietal and a regional emblem. Its presence in your portfolio underscores a commitment to Italy’s living vinous heritage, inviting enthusiasts to appreciate one of Piedmont’s most refined white wines."
+      ],
+      "sources": [
+        {
+          "label": "Piedmont wine region and Erbaluce characteristics",
+          "url": "https://ivinidelpiemonte.com/en/vini-e-territorio/vini/erbaluce/"
+        },
+        {
+          "label": "Erbaluce viticultural and DOCG details",
+          "url": "https://en.wikipedia.org/wiki/Erbaluce_di_Caluso"
+        }
+      ],
+      "reviewedAt": "2026-12-24"
     },
     {
       "kind": "varietal",
@@ -5177,7 +5219,7 @@
       "mode": "generated",
       "fingerprint": "ea2dadbd619de78320efa33a99267f78a7f60a80f4109e3b9e41b2fee7ce149e",
       "retryFingerprint": "ea2dadbd619de78320efa33a99267f78a7f60a80f4109e3b9e41b2fee7ce149e",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/fernao-pires\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -5321,8 +5363,8 @@
       "mode": "generated",
       "fingerprint": "46f3bf585afab82a64437203a150536ff28620eaedce2023803bcedc5cd30feb",
       "retryFingerprint": "46f3bf585afab82a64437203a150536ff28620eaedce2023803bcedc5cd30feb",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"varietal/grenache-pur\" contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-23",
+      "lastError": "invalid character ':' after array element"
     },
     {
       "kind": "varietal",
@@ -5341,8 +5383,8 @@
       "mode": "generated",
       "fingerprint": "7d96e298c9df4c5799f085545efd68e0dbe1da50ee57adf94545e0c3682721c3",
       "retryFingerprint": "7d96e298c9df4c5799f085545efd68e0dbe1da50ee57adf94545e0c3682721c3",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"varietal/macabeo\" contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-23",
+      "lastError": "research JSON must contain exactly two paragraphs"
     },
     {
       "kind": "varietal",
@@ -5411,7 +5453,7 @@
       "mode": "generated",
       "fingerprint": "d6bfaf949333d3b267e4e4f19283b67e16de415c46a5e536b464a69c8c3d45e3",
       "retryFingerprint": "d6bfaf949333d3b267e4e4f19283b67e16de415c46a5e536b464a69c8c3d45e3",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/malvasia-bianca\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -5493,7 +5535,7 @@
       "mode": "generated",
       "fingerprint": "24e16484f28256f978b2d2b04e9fa29d24d7f8771fd4394b98187581f5d330fc",
       "retryFingerprint": "24e16484f28256f978b2d2b04e9fa29d24d7f8771fd4394b98187581f5d330fc",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/merlot-cab\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -5503,7 +5545,7 @@
       "mode": "generated",
       "fingerprint": "530dd294ad614647fc6d0a3d04ee28b4be9b4dfbfb1e76fdfddf951abb92633e",
       "retryFingerprint": "530dd294ad614647fc6d0a3d04ee28b4be9b4dfbfb1e76fdfddf951abb92633e",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/merlot-cabernet-franc\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -5513,7 +5555,7 @@
       "mode": "generated",
       "fingerprint": "9c261f511af9d9ceb67c12ac8490dddc0b0765c284ff80c6f3fc6ab400fc9d51",
       "retryFingerprint": "9c261f511af9d9ceb67c12ac8490dddc0b0765c284ff80c6f3fc6ab400fc9d51",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/merlot-petit-verdot\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -5523,8 +5565,8 @@
       "mode": "generated",
       "fingerprint": "0528bb5ad48ad012d5024bc538f35ecbfe622408fc89dce4b10330653eacf05e",
       "retryFingerprint": "0528bb5ad48ad012d5024bc538f35ecbfe622408fc89dce4b10330653eacf05e",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"varietal/monastrell\" source label contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-23",
+      "lastError": "collection editorial \"varietal/monastrell\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "varietal",
@@ -5533,7 +5575,7 @@
       "mode": "generated",
       "fingerprint": "53af0bf8d24cd5bc9d740c927531a5ea061fb08a17d6700cf818b070973c5274",
       "retryFingerprint": "53af0bf8d24cd5bc9d740c927531a5ea061fb08a17d6700cf818b070973c5274",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/montepulciano-sangiovese\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -5587,8 +5629,8 @@
       "mode": "generated",
       "fingerprint": "6b2ba08f1f00a17ddf2e3983ebfc038f484c03a12a71c2c913a4c0d235e64594",
       "retryFingerprint": "6b2ba08f1f00a17ddf2e3983ebfc038f484c03a12a71c2c913a4c0d235e64594",
-      "retryAfter": "2026-12-24",
-      "lastError": "json: cannot unmarshal string into Go struct field Draft.paragraphs of type []string"
+      "retryAfter": "2027-01-23",
+      "lastError": "research did not find enough authoritative information"
     },
     {
       "kind": "varietal",
@@ -5669,7 +5711,7 @@
       "mode": "generated",
       "fingerprint": "ea0e352946dbc440669ca05a3c9653d30abaf64e531516904c64211c9206de0e",
       "retryFingerprint": "ea0e352946dbc440669ca05a3c9653d30abaf64e531516904c64211c9206de0e",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/poulsard-pinot-noir-trousseau\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -5765,8 +5807,8 @@
       "mode": "generated",
       "fingerprint": "81cec34fdeb96f2436f8de2040f5973594a807087ea6f89faf4465ebbaa86406",
       "retryFingerprint": "81cec34fdeb96f2436f8de2040f5973594a807087ea6f89faf4465ebbaa86406",
-      "retryAfter": "2026-12-24",
-      "lastError": "research JSON must contain exactly two paragraphs"
+      "retryAfter": "2027-01-23",
+      "lastError": "collection editorial \"varietal/sangiovese-barbera\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "varietal",
@@ -5805,7 +5847,7 @@
       "mode": "generated",
       "fingerprint": "a0de5f834b69782bda8b72653273f16bbf9a6c2c4adb5441b55f57357eb6342f",
       "retryFingerprint": "a0de5f834b69782bda8b72653273f16bbf9a6c2c4adb5441b55f57357eb6342f",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/savagnin\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -5974,9 +6016,31 @@
       "name": "Syrah / Tempranillo",
       "mode": "generated",
       "fingerprint": "7c3b81a0073d4ba00f3cb7beabdaa005f15f1b0abb1c730f5b0ff275322f3d20",
-      "retryFingerprint": "7c3b81a0073d4ba00f3cb7beabdaa005f15f1b0abb1c730f5b0ff275322f3d20",
-      "retryAfter": "2026-12-24",
-      "lastError": "research JSON has 201 words; expected 120 to 190"
+      "eyebrow": "Syrah / Tempranillo Blend from Galilee",
+      "heading": "Syrah / Tempranillo from Israel’s Galilee",
+      "paragraphs": [
+        "Israel’s Galilee region, comprising Upper and Lower Galilee and including the Golan Heights as a registered sub‑region, is among the country’s premier wine‑growing areas. Its elevated vineyards benefit from cool mountain breezes, significant diurnal temperature shifts, and well‑drained volcanic and terra rossa soils, lending wines a distinctive freshness, structure and mineral clarity despite Israel’s latitude ([ruepinard.com](https://ruepinard.com/en/wine/il.galilee?utm_source=openai)). Syrah has become especially promising in these conditions, thriving at altitude and increasingly recognized among Israel’s red varieties ([israeliwinedirect.com](https://www.israeliwinedirect.com/assets/client/File/38762-I-Wine-Review-2.pdf?utm_source=openai#page=7)).",
+        "Tempranillo, originally from Spain, is less expressive on its own and is commonly blended to moderate and diversify the flavor, lending plum, strawberry and gentle red‑fruit tones without dominating the profile ([en.wikipedia.org](https://en.wikipedia.org/wiki/Tempranillo?utm_source=openai)). In Galilee, blending Syrah’s peppery, floral and structure‑building qualities with Tempranillo’s red‑fruit subtlety reflects both botanical suitability and stylistic ambition. FineVines currently features a Mount Hermon Syrah‑Tempranillo blend sourced from Galilee, offering buyers a taste of that regional synergy."
+      ],
+      "sources": [
+        {
+          "label": "Israel’s Galilee wine region terroir",
+          "url": "https://royalwine.com/wp-content/uploads/2023/03/RWC-Catalog-22n-small.pdf#page=276"
+        },
+        {
+          "label": "Galilee cooler high‑altitude terroir",
+          "url": "https://ruepinard.com/en/wine/il.galilee"
+        },
+        {
+          "label": "Syrah plantings in Israel",
+          "url": "https://www.israeliwinedirect.com/assets/client/File/38762-I-Wine-Review-2.pdf#page=7"
+        },
+        {
+          "label": "Tempranillo varietal profile",
+          "url": "https://en.wikipedia.org/wiki/Tempranillo"
+        }
+      ],
+      "reviewedAt": "2026-12-24"
     },
     {
       "kind": "varietal",
@@ -6004,9 +6068,27 @@
       "name": "Tempranillo / Macabeo",
       "mode": "generated",
       "fingerprint": "2c9da8bd7869c52f3311814826cbfab91f21d77810fb796ea56ac7644c594a27",
-      "retryFingerprint": "2c9da8bd7869c52f3311814826cbfab91f21d77810fb796ea56ac7644c594a27",
-      "retryAfter": "2026-12-24",
-      "lastError": "research JSON has 195 words; expected 120 to 190"
+      "eyebrow": "Sparkling duo from Penedès",
+      "heading": "Tempranillo / Macabeo: a Catalan twist in Cava",
+      "paragraphs": [
+        "Penedès sits in Catalonia between the Mediterranean and the pre‑coastal hills of Barcelona and Tarragona. With a viticultural legacy spanning millennia, it is the heartland of Cava, Spain’s traditional‑method sparkling wine, and was the first DOP in the world to produce all its wines organically ([penedesturisme.cat](https://www.penedesturisme.cat/en/penedes-world-wine?utm_source=openai)). Macabeo (also known as Viura) is one of the region’s foundational white grape varieties, typically blended with Xarel·lo and Parellada in Cava to deliver freshness, subtle aromas, and structure ([en.wikipedia.org](https://en.wikipedia.org/wiki/Pened%C3%A8s_DOP?utm_source=openai)).",
+        "The combination of Tempranillo and Macabeo in sparkling wine is less orthodox but offers an intriguing counterpoint: Tempranillo brings early ripening and gently fruity notes, while Macabeo brings aromatic lift and a crisp feel when yields are managed ([rwcc.riojawine.com](https://rwcc.riojawine.com/uploads/multimedia/document/Rioja-bartender-guide.pdf?utm_source=openai#page=13)). Subirats, one of our partners, uses this pairing in its Cava offerings, weaving together a sense of region and innovation. This blend underscores Penedès’s spirit of experimentation within a tradition rooted in terroir and century‑old winemaking. Our selection invites the buyer to explore the tension between tradition and creativity in Catalan sparkling wine."
+      ],
+      "sources": [
+        {
+          "label": "Penedès region and organic pioneering",
+          "url": "https://penedesturisme.cat/en/penedes-world-wine"
+        },
+        {
+          "label": "Macabeo in Cava tradition",
+          "url": "https://en.wikipedia.org/wiki/Macabeo"
+        },
+        {
+          "label": "Use of Tempranillo and Macabeo in sparkling contexts",
+          "url": "https://rwcc.riojawine.com/uploads/multimedia/document/Rioja-bartender-guide.pdf#page=13"
+        }
+      ],
+      "reviewedAt": "2026-12-24"
     },
     {
       "kind": "varietal",
@@ -6015,7 +6097,7 @@
       "mode": "generated",
       "fingerprint": "a11a9f8e664d0d0eae84c99d50f8d001e64152448f4016c3ce5ff3adef4d231b",
       "retryFingerprint": "a11a9f8e664d0d0eae84c99d50f8d001e64152448f4016c3ce5ff3adef4d231b",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/tinta-de-toro\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -6143,7 +6225,7 @@
       "mode": "generated",
       "fingerprint": "541561a330553dec2d9f98308adeda3adf0301d4ee65ea1d821ad3ab6752a9e5",
       "retryFingerprint": "541561a330553dec2d9f98308adeda3adf0301d4ee65ea1d821ad3ab6752a9e5",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/verdejo\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -6209,7 +6291,7 @@
       "mode": "generated",
       "fingerprint": "3a11cd800092356257a44a47126e184178aa9c3dd42fd765e55fcd1925ea6943",
       "retryFingerprint": "3a11cd800092356257a44a47126e184178aa9c3dd42fd765e55fcd1925ea6943",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/vinhao\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -6219,7 +6301,7 @@
       "mode": "generated",
       "fingerprint": "86dad4afdb3db79bc4dd2734053866ba3aedcb83a3d9cae008af15f05c8c1508",
       "retryFingerprint": "86dad4afdb3db79bc4dd2734053866ba3aedcb83a3d9cae008af15f05c8c1508",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/viognier-sauvignon-blanc\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -6229,8 +6311,8 @@
       "mode": "generated",
       "fingerprint": "142f60874b8e4b705e9637fe0b014487e8fe1c82a9eb7f4b070857e7a57b2265",
       "retryFingerprint": "142f60874b8e4b705e9637fe0b014487e8fe1c82a9eb7f4b070857e7a57b2265",
-      "retryAfter": "2026-12-24",
-      "lastError": "collection editorial \"varietal/white-blend\" source label contains a prohibited dash or invalid UTF-8"
+      "retryAfter": "2027-01-23",
+      "lastError": "collection editorial \"varietal/white-blend\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "varietal",
@@ -6263,7 +6345,7 @@
       "mode": "generated",
       "fingerprint": "aad79444bb7ea1ecf2294b523e35e4417ca8fef7d8fc64ba691e72a349b65293",
       "retryFingerprint": "aad79444bb7ea1ecf2294b523e35e4417ca8fef7d8fc64ba691e72a349b65293",
-      "retryAfter": "2026-12-24",
+      "retryAfter": "2027-01-23",
       "lastError": "collection editorial \"varietal/zinfandel\" contains a prohibited dash or invalid UTF-8"
     }
   ]
