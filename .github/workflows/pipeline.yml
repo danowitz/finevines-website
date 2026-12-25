@@ -229,7 +229,12 @@ jobs:
       #    manifest is saved only after every upload and delete succeeds, and the
       #    purge succeeds before the manifest is saved (see deploy.Run's
       #    ordering invariants).
+      - name: Snapshot the public sitemap
+        if: ${{ env.FINEVINES_SITE_BASE_URL == 'https://finevines.com' }}
+        run: python tools/pipeline/verify_sitemap.py snapshot --snapshot .run/sitemap-before.xml
+
       - name: Deploy
+        id: deploy
         run: ./finevines deploy
 
       # 6. Commit the state back. AFTER the deploy, so the repo never claims to
@@ -280,6 +285,13 @@ jobs:
       #    (Runbook: docs/operations.md, per Task 9.)
       - name: Send the digest
         run: ./finevines notify -before .run/wines-before.json -applied .run/queue-applied.json
+
+      # Report public verification failures without interrupting commit-back,
+      # review receipts, or the content digest after a successful upload.
+      - name: Verify the live production sitemap and new pages
+        if: ${{ !cancelled() && steps.deploy.outcome == 'success' && env.FINEVINES_SITE_BASE_URL == 'https://finevines.com' }}
+        timeout-minutes: 10
+        run: python tools/pipeline/verify_sitemap.py verify --snapshot .run/sitemap-before.xml
 
   # CI health is intentionally separate from the content digest and from the
   # publisher job itself. A dependent job still starts when the publisher fails

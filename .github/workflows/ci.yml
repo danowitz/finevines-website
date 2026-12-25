@@ -51,6 +51,9 @@ jobs:
       - name: Go tests
         run: go test ./...
 
+      - name: Sitemap verification unit tests
+        run: python -B tools/pipeline/test_verify_sitemap.py
+
       - name: Node unit tests
         run: npm run test:unit
 
