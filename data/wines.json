@@ -122771,6 +122771,7 @@
     "drinkWindow": "2026–2040",
     "imagePath": "assets/img/wines/shibumi-knoll-pinot-noir-sonoma-coast-2023.jpg",
     "imageSource": "scraped-web",
+    "imageSourceUrl": "https://saratogawine.com/product/shibumi-knoll-pinot-noir-2019-750ml",
     "sources": {
       "abv": "found",
       "appellation": "found",
@@ -122789,11 +122790,7 @@
     "metadataScore": 92,
     "matchConfidence": 95,
     "enrichedAt": "2026-11-25T08:25:15Z",
-    "slug": "shibumi-knoll-pinot-noir-sonoma-coast-2023",
-    "imageReviewStatus": "",
-    "imageReviewedAt": "",
-    "imageReviewActionId": "",
-    "imageSourceUrl": "https://saratogawine.com/product/shibumi-knoll-pinot-noir-2019-750ml"
+    "slug": "shibumi-knoll-pinot-noir-sonoma-coast-2023"
   },
   {
     "id": "01tPL00000GYPMAYA5",

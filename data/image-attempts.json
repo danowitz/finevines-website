@@ -9510,9 +9510,9 @@
   "attempts": 2
  },
  "620209*": {
-  "lastAttempted": "2026-11-26T08:29:51.160Z",
+  "lastAttempted": "2026-12-27T08:26:49.472Z",
   "outcome": "miss",
-  "attempts": 1,
+  "attempts": 2,
   "matcherVersion": "google-image-consensus-v1"
  },
  "620302": {
@@ -9569,9 +9569,9 @@
   "attempts": 1
  },
  "620704": {
-  "lastAttempted": "2026-11-26T08:30:33.279Z",
+  "lastAttempted": "2026-12-27T08:26:49.482Z",
   "outcome": "miss",
-  "attempts": 1,
+  "attempts": 2,
   "matcherVersion": "google-image-consensus-v1"
  },
  "620801*": {
