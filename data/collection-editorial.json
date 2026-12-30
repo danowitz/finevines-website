@@ -1595,10 +1595,10 @@
       "slug": "gerard-tremblay",
       "name": "Gerard Tremblay",
       "mode": "generated",
-      "fingerprint": "dc9e5f766831624e4ebccd7c396c75da07b28478fdb72e713e6b3e0e7ef24ad2",
-      "retryFingerprint": "dc9e5f766831624e4ebccd7c396c75da07b28478fdb72e713e6b3e0e7ef24ad2",
-      "retryAfter": "2027-01-25",
-      "lastError": "collection editorial \"producer/gerard-tremblay\" contains a prohibited dash or invalid UTF-8"
+      "fingerprint": "4a33c8c4a39cda399b84dfc14b6168e61c1dd1e0df773eebf952c22e73b57eb6",
+      "retryFingerprint": "4a33c8c4a39cda399b84dfc14b6168e61c1dd1e0df773eebf952c22e73b57eb6",
+      "retryAfter": "2027-01-29",
+      "lastError": "research JSON must contain exactly two paragraphs"
     },
     {
       "kind": "producer",
@@ -3940,10 +3940,28 @@
       "slug": "zolo",
       "name": "Zolo",
       "mode": "generated",
-      "fingerprint": "828a08ee162449b9b90eb88467a7a0f112f620287762ccecdb2f977b52c6dd96",
-      "retryFingerprint": "828a08ee162449b9b90eb88467a7a0f112f620287762ccecdb2f977b52c6dd96",
-      "retryAfter": "2027-01-24",
-      "lastError": "collection editorial \"producer/zolo\" contains a prohibited dash or invalid UTF-8"
+      "fingerprint": "ee693de414ddb84628cf6d519c4489b45a2e8a5b697a0e0111c6a9ee3fd4dee0",
+      "eyebrow": "From Mendoza’s Luján de Cuyo",
+      "heading": "Zolo: Modern Estate Winery with Mendoza Character",
+      "paragraphs": [
+        "Zolo is an Argentine winery founded in 2003 by doctor and oenological pioneer Patricia Ortiz, rooted in Mendoza's Luján de Cuyo with estate vineyards in Agrelo and Alto Agrelo. The winemaking team includes Fabian Valenzuela and Jean Claude Berrouet, formerly of Château Pétrus, bringing a blend of modern technique and local sensibility. The operation is both ambitious and grounded: a purpose-built facility with two‑million liter capacity and 1300 oak barrels supports a program that ranges from fruit‑forward classic bottlings to concentrated Reserve and Black tiers, all built on sustainable estate practices. ([vinodelsol.com](https://vinodelsol.com/thewineries/zolo/?utm_source=openai))",
+        "Zolo’s portfolio reflects Mendoza’s strength across both red and white varietals. Malbec remains the backbone, accompanied by Cabernet Sauvignon, Torrontés, Chardonnay and blends such as the Signature White (Torrontés, Sauvignon Blanc, Chardonnay) and Signature Red. The Unoaked Chardonnay offers bright fruit expression free from wood influence. Torrontés, Argentina’s aromatic white grape, finds a fresh, floral home here, while reds like Malbec and Cabernet bring ripe fruit with structure. This selection provides wine buyers at FineVines a clear sense of regional typicity, winemaking ambition and stylistic breadth to explore. ([wijnfeld.nl](https://wijnfeld.nl/en/wineries/zolo?utm_source=openai))"
+      ],
+      "sources": [
+        {
+          "label": "Zolo winery overview (Tapiz / Fincas Patagónicas)",
+          "url": "https://www.tapiz.com.ar/zolo"
+        },
+        {
+          "label": "Zolo profile and portfolio details (Vino del Sol)",
+          "url": "https://vinodelsol.com/thewineries/zolo/"
+        },
+        {
+          "label": "Unoaked Chardonnay technical notes (Vitobebidas)",
+          "url": "https://www.vitobebidas.com/productos/zolo-chardonnay-750/?entry_category_id=8421697\u0026entry_path=category"
+        }
+      ],
+      "reviewedAt": "2026-12-30"
     },
     {
       "kind": "producer",
@@ -4269,9 +4287,9 @@
       "slug": "chablis",
       "name": "Chablis",
       "mode": "generated",
-      "fingerprint": "95529983adb5bc45b320701020520fb2b59ae7d716a6d54a99c43f47f2bc822a",
-      "retryFingerprint": "95529983adb5bc45b320701020520fb2b59ae7d716a6d54a99c43f47f2bc822a",
-      "retryAfter": "2027-01-21",
+      "fingerprint": "dfa4bc26e0d03cb15f925c3c181965ee64b230e402a516dc53508567fd0031d9",
+      "retryFingerprint": "dfa4bc26e0d03cb15f925c3c181965ee64b230e402a516dc53508567fd0031d9",
+      "retryAfter": "2027-01-29",
       "lastError": "collection editorial \"region/chablis\" contains a prohibited dash or invalid UTF-8"
     },
     {
@@ -4487,9 +4505,9 @@
       "slug": "mendoza",
       "name": "Mendoza",
       "mode": "generated",
-      "fingerprint": "c6404a46bcddaf1bdb52617dff3a19f81e5a897ac78c69860fee05e81b763f49",
-      "retryFingerprint": "c6404a46bcddaf1bdb52617dff3a19f81e5a897ac78c69860fee05e81b763f49",
-      "retryAfter": "2027-01-21",
+      "fingerprint": "42432dd20ea17e192e6f5cf8670433b9c56b7dd7d09204fc3f88f5a1dc2e765d",
+      "retryFingerprint": "42432dd20ea17e192e6f5cf8670433b9c56b7dd7d09204fc3f88f5a1dc2e765d",
+      "retryAfter": "2027-01-29",
       "lastError": "collection editorial \"region/mendoza\" contains a prohibited dash or invalid UTF-8"
     },
     {
