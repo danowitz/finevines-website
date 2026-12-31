@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-30T08:23:27Z",
+  "updated": "2026-12-31T08:23:21Z",
   "windowDays": 30,
   "wines": [
     {
       "slug": "huteau-boulanger-sancerre-laetitia-ducroux-2025",
-      "cases": 321.08333
+      "cases": 323.08333
     },
     {
       "slug": "domaine-vacheron-sancerre-blanc-2024",
-      "cases": 292.16668
+      "cases": 293.16668
     },
     {
       "slug": "bonnamy-cremant-de-loire-blanc-brut",
-      "cases": 148
+      "cases": 151
     },
     {
       "slug": "domaine-de-la-villaudiere-sancerre-les-caillottes-2025",
@@ -20,11 +20,11 @@
     },
     {
       "slug": "jl-chave-selection-cotes-du-rhone-mon-coeur-2024",
-      "cases": 80.25
+      "cases": 78.58334
     },
     {
-      "slug": "taonga-sauvignon-blanc-marlborough-2025",
-      "cases": 78.66667
+      "slug": "domaine-sautereau-sancerre-blanc-2025",
+      "cases": 78.16666000000001
     }
   ]
 }

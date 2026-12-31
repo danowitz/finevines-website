@@ -5241,7 +5241,7 @@
       "slug": "chardonnay",
       "name": "Chardonnay",
       "mode": "generated",
-      "fingerprint": "b143f47d9f9dc5897073e11c5bde073f21788f6d14ada657a556d7066e350db5",
+      "fingerprint": "0c6cc90003df32828f0167330f7ef9759bb631afc2ad2e50a101f252e55583fd",
       "eyebrow": "Varietal Focus",
       "heading": "Chardonnay: A Global Benchmark in White Wine",
       "paragraphs": [
@@ -5262,7 +5262,7 @@
           "url": "https://winefolly.com/grapes/chardonnay/"
         }
       ],
-      "reviewedAt": "2026-12-10"
+      "reviewedAt": "2026-12-31"
     },
     {
       "kind": "varietal",
@@ -5874,6 +5874,7 @@
       "name": "Red Blend",
       "mode": "generated",
       "fingerprint": "b9f27954703dec5d42bc6c13e46f695f24b6a92d5826dcf8b984a13e96d9e23c",
+      "retryFingerprint": "c5f43b3dd123491a2b8986f0e30805118362f3a92fe1afce918b3039941a9c7a",
       "eyebrow": "Varietal Insight",
       "heading": "Understanding Red Blend",
       "paragraphs": [
@@ -5898,7 +5899,9 @@
           "url": "https://en.wikipedia.org/wiki/Israeli_wine"
         }
       ],
-      "reviewedAt": "2026-09-23"
+      "retryAfter": "2027-01-30",
+      "reviewedAt": "2026-09-23",
+      "lastError": "collection editorial \"varietal/red-blend\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "varietal",
