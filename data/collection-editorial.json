@@ -4297,10 +4297,10 @@
       "slug": "champagne",
       "name": "Champagne",
       "mode": "generated",
-      "fingerprint": "d932ba8785a5f1ad782d3693d7bd740bc03193102aafea4332d0f5694960177e",
-      "retryFingerprint": "d932ba8785a5f1ad782d3693d7bd740bc03193102aafea4332d0f5694960177e",
-      "retryAfter": "2027-01-21",
-      "lastError": "research JSON has 198 words; expected 120 to 190"
+      "fingerprint": "f96175e81cf0bccb94715e025a7528d31b4c60fdbe9a0079d710c4b78ae86f72",
+      "retryFingerprint": "f96175e81cf0bccb94715e025a7528d31b4c60fdbe9a0079d710c4b78ae86f72",
+      "retryAfter": "2027-01-31",
+      "lastError": "research JSON has 191 words; expected 120 to 190"
     },
     {
       "kind": "region",
@@ -5269,9 +5269,9 @@
       "slug": "chardonnay-pinot-noir",
       "name": "Chardonnay / Pinot Noir",
       "mode": "generated",
-      "fingerprint": "b4d86e64e2511c32a73f3f117fb266b51fe1e82456ee93bd46a8d39d6f2fb5f3",
-      "retryFingerprint": "b4d86e64e2511c32a73f3f117fb266b51fe1e82456ee93bd46a8d39d6f2fb5f3",
-      "retryAfter": "2027-01-22",
+      "fingerprint": "c148c38287580d0b02110de1037f9f66a93773e4329564554103c6d381615a83",
+      "retryFingerprint": "c148c38287580d0b02110de1037f9f66a93773e4329564554103c6d381615a83",
+      "retryAfter": "2027-01-31",
       "lastError": "collection editorial \"varietal/chardonnay-pinot-noir\" contains a prohibited dash or invalid UTF-8"
     },
     {
