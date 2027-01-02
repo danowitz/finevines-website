@@ -3124,8 +3124,8 @@
       "mode": "generated",
       "fingerprint": "bd71622bfbe4384b1d46c0ca1aec8ddaf2f8b6192e5fd9edcdf900371e9d10de",
       "retryFingerprint": "bd71622bfbe4384b1d46c0ca1aec8ddaf2f8b6192e5fd9edcdf900371e9d10de",
-      "retryAfter": "2027-01-02",
-      "lastError": "research JSON must contain exactly two paragraphs"
+      "retryAfter": "2027-02-01",
+      "lastError": "collection editorial \"producer/powers\" contains a prohibited dash or invalid UTF-8"
     },
     {
       "kind": "producer",

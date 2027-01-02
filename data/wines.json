@@ -41006,6 +41006,7 @@
     "drinkWindow": "2026‑2036",
     "imagePath": "assets/img/wines/domaine-daniel-bouland-morgon-pre-jourdan-2023.jpg",
     "imageSource": "scraped-web",
+    "imageSourceUrl": "https://sometimesalways.com.au/products/daniel-bouland-morgon-pre-jourdan-gamay-2023",
     "sources": {
       "abv": "found",
       "appellation": "found",
@@ -41024,11 +41025,7 @@
     "metadataScore": 77,
     "matchConfidence": 95,
     "enrichedAt": "2026-12-01T08:32:07Z",
-    "slug": "domaine-daniel-bouland-morgon-pre-jourdan-2023",
-    "imageReviewStatus": "",
-    "imageReviewedAt": "",
-    "imageReviewActionId": "",
-    "imageSourceUrl": "https://sometimesalways.com.au/products/daniel-bouland-morgon-pre-jourdan-gamay-2023"
+    "slug": "domaine-daniel-bouland-morgon-pre-jourdan-2023"
   },
   {
     "id": "01tDu000000O0jiIAC",

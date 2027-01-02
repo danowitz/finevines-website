@@ -1,14 +1,14 @@
 {
-  "updated": "2027-01-01T08:23:11Z",
+  "updated": "2027-01-02T08:20:52Z",
   "windowDays": 30,
   "wines": [
     {
       "slug": "huteau-boulanger-sancerre-laetitia-ducroux-2025",
-      "cases": 322.08333
+      "cases": 283.08333
     },
     {
       "slug": "domaine-vacheron-sancerre-blanc-2024",
-      "cases": 286.16668
+      "cases": 237.33334
     },
     {
       "slug": "bonnamy-cremant-de-loire-blanc-brut",
@@ -23,8 +23,8 @@
       "cases": 78.16666000000001
     },
     {
-      "slug": "henri-bourgeois-pure-sauvignon-blanc-vin-de-pays-2025",
-      "cases": 74.16666000000001
+      "slug": "jl-chave-selection-cotes-du-rhone-mon-coeur-2024",
+      "cases": 70.58334
     }
   ]
 }
